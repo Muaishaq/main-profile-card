@@ -222,7 +222,9 @@ const ProfileCard = () => {
           transition={{ delay: 1.5, duration: 0.5 }}
         >
           <motion.a
-            href="#projects"
+            href="https://muaishaq.github.io/portfolio/#projects"
+            target="_blank"
+            rel="noopener noreferrer"
             className="primary-button"
             whileHover={{ 
               scale: 1.05,
@@ -233,7 +235,9 @@ const ProfileCard = () => {
             See My Work
           </motion.a>
           <motion.a
-            href="#contact"
+            href="https://linkedin.com/in/muaishaq"
+            target="_blank"
+            rel="noopener noreferrer"
             className="secondary-button"
             whileHover={{ 
               scale: 1.05,
