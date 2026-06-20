@@ -222,7 +222,7 @@ const ProfileCard = () => {
           transition={{ delay: 1.5, duration: 0.5 }}
         >
           <motion.a
-            href="https://muaishaq.github.io/portfolio/#projects"
+            href="https://muaishaq-portfolio.netlify.app/#projects"
             target="_blank"
             rel="noopener noreferrer"
             className="primary-button"
