@@ -39,19 +39,19 @@
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
-  padding: 1.5rem 1.75rem;
+  padding: 1.25rem 1.5rem;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.75rem;
-  max-width: 380px;
-  max-height: 90vh;
+  gap: 0.6rem;
+  max-width: 400px;
+  max-height: 85vh;
   margin: 0 auto;
   transition: all 0.3s ease;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
   z-index: 10;
   perspective: 1000px;
-  overflow-y: auto;
+  overflow: hidden;
 }
 
 .profile-card:hover {
@@ -80,18 +80,18 @@
 /* Photo Container with animated ring */
 .photo-container {
   position: relative;
-  width: 110px;
-  height: 110px;
-  margin-bottom: 0.25rem;
+  width: 140px;
+  height: 140px;
+  margin-bottom: 0.5rem;
 }
 
 .profile-photo {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 30%;
+  object-position: center 25%;
   border-radius: 50%;
-  border: 3px solid var(--neon-cyan);
+  border: 4px solid var(--neon-cyan);
   position: relative;
   z-index: 2;
 }
@@ -110,8 +110,8 @@
 /* Name with gradient text */
 .name {
   font-family: var(--font-display);
-  font-size: 1.4rem;
-  font-weight: 700;
+  font-size: 1.6rem;
+  font-weight: 800;
   background: linear-gradient(135deg, var(--text-primary) 0%, var(--neon-cyan) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -125,8 +125,8 @@
 /* Title with typing animation */
 .title {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 500;
+  font-size: 0.95rem;
+  font-weight: 700;
   color: var(--neon-cyan);
   margin: 0;
   text-align: center;
@@ -150,8 +150,9 @@
 /* Bio with staggered reveal */
 .bio {
   text-align: center;
-  color: var(--text-muted);
-  font-size: 0.8rem;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
   line-height: 1.4;
 }
 
@@ -169,15 +170,15 @@
 
 .social-link {
   font-family: var(--font-body);
-  font-size: 0.75rem;
-  font-weight: 500;
-  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
   text-decoration: none;
   transition: all 0.3s ease;
-  padding: 0.35rem 0.75rem;
+  padding: 0.4rem 0.85rem;
   border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid transparent;
+  background: rgba(0, 245, 196, 0.1);
+  border: 1px solid var(--border-subtle);
 }
 
 .social-link:hover {
@@ -197,9 +198,9 @@
 .primary-button,
 .secondary-button {
   font-family: var(--font-body);
-  font-size: 0.8rem;
-  font-weight: 500;
-  padding: 0.6rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 0.7rem 1.35rem;
   border-radius: var(--radius-md);
   text-decoration: none;
   text-align: center;
@@ -265,8 +266,8 @@
   }
 
   .photo-container {
-    width: 100px;
-    height: 100px;
+    width: 120px;
+    height: 120px;
   }
 
   .name {
@@ -307,8 +308,8 @@
   }
 
   .photo-container {
-    width: 90px;
-    height: 90px;
+    width: 110px;
+    height: 110px;
   }
 
   .name {

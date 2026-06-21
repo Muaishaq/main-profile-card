@@ -2,8 +2,9 @@ import { useState, useEffect, useRef } from 'react';
 import { motion, useMotionValue, useTransform, useSpring } from 'framer-motion';
 import './App.css';
 
-// Particle Background Component
+// Particle Background Component - Creates animated floating particles
 const ParticleBackground = () => {
+  // Generate 50 random particles with varying positions, sizes, and animation durations
   const particles = Array.from({ length: 50 }, (_, i) => ({
     id: i,
     x: Math.random() * 100,
@@ -39,7 +40,7 @@ const ParticleBackground = () => {
   );
 };
 
-// Typing Animation Component
+// Typing Animation Component - Simulates typing effect for text
 const TypingAnimation = ({ text, delay = 0 }) => {
   const [displayText, setDisplayText] = useState('');
   
@@ -47,6 +48,7 @@ const TypingAnimation = ({ text, delay = 0 }) => {
     let index = 0;
     const timeout = setTimeout(() => {
       const interval = setInterval(() => {
+        // Add one character at a time until complete
         if (index < text.length) {
           setDisplayText((prev) => prev + text[index]);
           index++;
@@ -67,12 +69,12 @@ const TypingAnimation = ({ text, delay = 0 }) => {
   );
 };
 
-// Main Profile Card Component
+// Main Profile Card Component - Enhanced with animations and interactions
 const ProfileCard = () => {
   const ref = useRef(null);
   const [isHovered, setIsHovered] = useState(false);
   
-  // Mouse follow spotlight effect
+  // Track mouse position for spotlight and tilt effects
   const mouseX = useMotionValue(0);
   const mouseY = useMotionValue(0);
   
@@ -84,10 +86,11 @@ const ProfileCard = () => {
     mouseY.set(y);
   };
 
-  // 3D tilt effect
+  // Create 3D tilt effect based on mouse position
   const rotateX = useTransform(mouseY, [0, 400], [5, -5]);
   const rotateY = useTransform(mouseX, [0, 400], [-5, 5]);
   
+  // Smooth spring animation for tilt effect
   const springConfig = { damping: 20, stiffness: 300 };
   const rotateXSpring = useSpring(rotateX, springConfig);
   const rotateYSpring = useSpring(rotateY, springConfig);
@@ -166,7 +169,7 @@ const ProfileCard = () => {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6, duration: 0.5 }}
         >
-          <TypingAnimation text="AI Engineer & Full-Stack Developer" delay={700} />
+          <TypingAnimation text="AI/ML Engineer & Full-Stack Developer, and Computer Scientist" delay={700} />
         </motion.p>
 
         {/* Bio with staggered reveal */}

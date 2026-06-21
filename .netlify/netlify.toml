@@ -10,7 +10,6 @@ headers = []
 publish = "C:\\Users\\MUAISHAQ\\Desktop\\DIV ME\\My-Profile-Card-Standalone\\dist"
 publishOrigin = "config"
 commandOrigin = "config"
-base = "C:\\Users\\MUAISHAQ\\Desktop\\DIV ME\\My-Profile-Card-Standalone"
 command = "npm run build"
 
 [build.environment]
